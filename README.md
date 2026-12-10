@@ -6,7 +6,8 @@ Hi, I'm [M Revan Apriyandi](https://revanapriyandi.vercel.app/), a Web Developer
   
 **Talking about Personal Stuffs:**
 
-- 👨🏽‍💻 I’m currently working on something cool :wink:;
+- 👨🏽‍💻 I’m currently working on [Syeana](https://app.syeana.com) and its AI-powered customer service;
+- 📞 I’m also building a PBX softphone for web and Android;
 - 🌱 I’m currently learning PostgreSQL and Python; 
 - 💬 Ask me about anything, I am happy to help;
 - 📫 How to reach me: [@revan_apriyandi](https://www.instagram.com/revan_apriyandi)
